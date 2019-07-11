@@ -8,7 +8,7 @@ Welcome to the wbackup wiki!
 1. Any type of linux system. Tested on these bellow:
    CentOS, Ubuntu, Redhat Linux, Sun Solaris
 
-# What type of database can be used with wbackup
+# What database can be supported
 1. Postgres
 2. MySql
 3. Redis
