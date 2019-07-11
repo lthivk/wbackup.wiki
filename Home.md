@@ -5,7 +5,7 @@ Welcome to the wbackup wiki!
 2. Send backup files to remote host in 2 ways: SCP or ftp.
 
 # Run environment
-1. Any type of linux system. Tested on these OSs bellow:
+1. Any type of linux system. Tested on these bellow:
    CentOS, Ubuntu, Redhat Linux, Sun Solaris
 
 # What type of database can be used with wbackup
@@ -13,4 +13,4 @@ Welcome to the wbackup wiki!
 2. MySql
 3. Redis
 4. Mongod
-5. Any file or folder ON os
+5. Any file or folder
